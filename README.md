@@ -38,7 +38,6 @@ OrangeHRM_Automation
 │   └── com.orangehrm.tests
 │       ├── LoginTest.java
 │       ├── DashBoardTest.java
-│       └── FirstTest.java
 │
 ├── reports/       (Generated during execution)
 ├── screenshots/   (Generated during execution)
