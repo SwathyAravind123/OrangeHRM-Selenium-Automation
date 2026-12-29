@@ -4,7 +4,7 @@
 
 This project automates functional testing of the OrangeHRM web application using Java, Selenium WebDriver, TestNG, and Maven.
 
-The project follows the Page Object Model (POM) design pattern to improve code reusability, maintainability, and test organization.
+The framework follows the **Page Object Model (POM)** design pattern to improve code reusability, maintainability, and test organization.
 
 ## Technologies Used
 
@@ -40,8 +40,8 @@ OrangeHRM_Automation
 │       ├── DashBoardTest.java
 │       └── FirstTest.java
 │
-├── reports
-├── screenshots
+├── reports/       (Generated during execution)
+├── screenshots/   (Generated during execution)
 ├── pom.xml
 ├── testing.xml
 └── .gitignore
@@ -50,6 +50,7 @@ OrangeHRM_Automation
 ## Test Scenarios
 
 ### Login Module
+
 - Verify successful login.
 - Verify invalid login credentials.
 - Verify login with empty fields.
@@ -60,6 +61,7 @@ OrangeHRM_Automation
 - Verify forgot password navigation.
 
 ### Dashboard Module
+
 - Verify dashboard URL.
 - Verify dashboard heading.
 - Verify Admin navigation.
@@ -88,8 +90,6 @@ OrangeHRM_Automation
 4. Ensure Java 21 and Chrome are installed.
 5. Run `testing.xml` as a TestNG Suite.
 
-Alternatively, execute the suite using Maven if TestNG suite execution is configured in the Maven build.
-
 ## Test Reports
 
 Extent Reports generates an HTML execution report at:
@@ -98,7 +98,7 @@ Extent Reports generates an HTML execution report at:
 
 Failure screenshots are saved in the `screenshots` directory.
 
-These generated folders are excluded from Git using `.gitignore`.
+These folders are generated during test execution and excluded from Git using `.gitignore`.
 
 ## Application Under Test
 
@@ -107,4 +107,3 @@ These generated folders are excluded from Git using `.gitignore`.
 ## Author
 
 QA Automation Testing Project
-
